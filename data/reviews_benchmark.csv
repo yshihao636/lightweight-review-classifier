@@ -1,0 +1,31 @@
+review,label
+Great build quality and fast setup for our lab experiments,positive
+Clean interface and reliable metrics export,positive
+Smooth workflow with helpful error logs,positive
+Love how clear the documentation and examples are,positive
+Solid accuracy on small validation splits,positive
+Excellent speed and worth using for quick checks,positive
+Fast startup and clean output format,positive
+Reliable isolation and accurate summary,positive
+Clear structure and helpful tracebacks,positive
+Smooth experience with solid stability,positive
+Helpful report layout and clean tables,positive
+Accurate calculation and clear boundaries,positive
+Worth adopting for daily smoke tests,positive
+I worried it might crash but it actually worked fine,positive
+Zero delay after caching and never feels slow,positive
+Broken installer and slow response times,negative
+Terrible latency with frequent crash on startup,negative
+Buggy parser produced confusing error output,negative
+Poor documentation and failed dependency check,negative
+Waste of compute on unstable runs,negative
+Noisy logs and slow container teardown,negative
+Failed to load dataset with broken schema check,negative
+Unstable memory usage and terrible timeout handling,negative
+Confusing configuration and poor defaults,negative
+Slow execution and buggy retry loop,negative
+Delay on every request and noisy warnings,negative
+Crash during evaluation with failed export,negative
+Poor error messages and unstable output,negative
+Looks clean on the surface yet misses every edge case,negative
+Fast enough in demos but completely unusable in practice,negative
